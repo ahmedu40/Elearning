@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .box{
+
+            height: 50px;
+            width: 50px;
+            border: 5px solid cyan;
+            border-radius: 3px;
+            box-shadow: 0 0 8px cyan, 0 0 8px cyan inset;
+            animation:  example 2s ease infinite;
+
+        }
+        
+        @keyframes example {
+
+           0%{
+
+            transform: rotateX(0deg) rotateY(0deg);
+           } 
+           
+           33%{
+
+            transform: rotateX(180deg) rotateY(0deg);
+           } 0%{
+
+            transform: rotateX(180deg) rotateY(18deg);
+           } 0%{
+
+            transform: rotate(18deg) rotate(180deg);
+           }
+        }
+
+        svg{
+
+            border: 3px solid black;
+        }
+
+        .circe{
+
+            transition: transform 1s;
+        }
+
+        .circe:hover{
+
+            transform: rotate(50deg);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box">
+
+
+
+    </div>
+
+    <section>
+       <svg width="400" height="400" viewBox="0 0 400 400">
+
+  <!-- Square (rectangle) -->
+  <rect x="100" y="100" width="200" height="200" fill="lightblue" stroke="black" stroke-width="2" />
+
+  <!-- Circle (wareeg) -->
+  <circle cx="200" cy="200" r="100" fill="green" stroke="black" stroke-width="2" />
+
+</svg>
+
+    </section>
+</body>
+</html>

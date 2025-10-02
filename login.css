@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wdth,wght@0,77,300;1,77,300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=TASA+Orbiter:wght@400..800&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "TASA Orbiter", sans-serif;
+
+}
+
+.container{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+form *{
+
+
+    margin: 5px;
+}
+
+form h4{
+
+    font-size: 20px;
+    font-weight: 300;
+    padding-left: 5px;
+
+}
+
+.form_control{
+
+    position: relative;
+
+
+}
+
+.form_control input{
+
+    width: 100%;
+    padding: 20px;
+    padding-left: 40px;
+
+
+}
+
+input:focus{
+
+        border-color: #003049;
+        outline: none;
+
+}
+
+.fa-lock{
+
+    position: absolute;
+    left: 10px;
+    top: 20px;
+    font-size: 20px;
+}
+
+.fa-user{
+   
+    position: absolute;
+    left: 10px;
+    top: 20px;
+    font-size: 20px;
+}
+
+.form_controls{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+    font-size: 15px;
+}
+
+.btn{
+    padding: 15px 25px;
+    background-color: #003049;
+    color: #fff;
+    border: none;
+    outline: none;
+    font-size: 17px;
+    border-radius: 50px;
+    display: block;
+    width: 100%;
+
+
+}
+
+.mess p{
+
+    text-decoration: none;
+    margin: 10px;
+    text-align: center;
+    padding-left: 30px;
+    padding-top: 20px;
+    color: black;
+    font-weight: bold;
+}
+
+.image{
+
+    margin-left: 30px;
+}
+
+.form_control i.fa-check{
+
+    position:absolute ;
+    text-align: right;
+    color: #31ca15;
+    top: 25px;
+    bottom: 0;
+    right: 5px;
+    font-size: 20px;
+    visibility: hidden;
+
+}
+
+.form_control i.fa-close{
+
+    position:absolute ;
+    text-align: right;
+    color: #ec5a36;
+    top: 25px;
+    bottom: 0;
+    right: 5px;
+    font-size: 20px;
+    visibility: hidden;
+
+}
+
+
+
+.form_control small{
+
+    display: block;
+    color: #ec5a36;
+    margin: 0;
+    margin-left: 3px;
+    visibility: hidden;
+}
+
+.form_control.success input{
+
+    border: 1px solid #31ca15;
+    
+}
+
+
+.form_control.error input{
+
+    border: 1px solid #ec5a36;
+    
+}
+
+.form_control.error small{
+
+    visibility: visible;
+}

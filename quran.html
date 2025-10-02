@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quran E-Learning Platform</title>
+    <link rel="stylesheet" href="style.css"> 
+
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #00796b; /* Midab cagaaran oo Qur'aan ku habboon */
+}
+
+/* Container-ka Liiska Suuradaha */
+#surah-list-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); /* Grid-ka Sanduuqyada */
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.surah-box {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-align: left;
+    display: flex;
+    align-items: center;
+}
+
+.surah-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.surah-number {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #004d40;
+    margin-right: 15px;
+    background-color: #e0f2f1;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.surah-names {
+    flex-grow: 1;
+}
+
+.arabic-name {
+    font-family: 'Scheherazade New', serif; /* Isticmaal font Carabi qurxoon */
+    font-size: 1.4em;
+    margin: 0;
+    color: #00796b;
+}
+
+.english-name {
+    font-size: 0.9em;
+    color: #757575;
+    margin: 0;
+}
+
+.ayah-count {
+    font-size: 0.8em;
+    color: #9e9e9e;
+    margin-left: 10px;
+    background-color: #f5f5f5;
+    padding: 4px 8px;
+    border-radius: 5px;
+}
+
+/* Muuqaalka Ayadaha */
+#ayah-viewer {
+    text-align: right; /* Qur'aanku waa midig */
+    padding: 20px;
+}
+
+.ayah {
+    border-bottom: 1px dashed #bdbdbd;
+    padding: 15px 0;
+    margin-bottom: 10px;
+}
+
+.ayah-arabic {
+    font-family: 'Scheherazade New', serif; 
+    font-size: 2.2em;
+    direction: rtl; /* Xaqiiji Carabi xagga midig ka billaabanayo */
+    margin: 0 0 10px 0;
+}
+
+.ayah-translation {
+    font-size: 1em;
+    direction: ltr; /* English xagga bidix ka billaabanayo */
+    color: #555;
+    text-align: left;
+}
+
+/* Qaybta Cusub: Madaxa Ayah-da ee Ayah Viewer-ka */
+.ayah-header {
+    display: flex;
+    justify-content: space-between; /* Kala fogee lambarka iyo audio-ga */
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.ayah-number-badge {
+    background-color: #004d40;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+/* Audio Player-ka */
+audio {
+    width: 250px; /* Si uu u yaraado */
+    height: 30px;
+}
+
+.ayah-arabic {
+    /* Waa sidii hore: Arabic text formatting */
+    font-family: 'Scheherazade New', serif; 
+    font-size: 2.2em;
+    direction: rtl; 
+    margin: 15px 0 10px 0;
+}
+
+.ayah-translation {
+    /* Waa sidii hore: English translation formatting */
+    font-size: 1em;
+    direction: ltr; 
+    color: #555;
+    text-align: left;
+}
+    </style>
+</head>
+<body>
+
+    <h1>Qur'an Platform - Liiska Suuradaha</h1>
+    
+    <section id="surah-list-container">
+        </section>
+
+    <section id="ayah-viewer" style="display:none;">
+        <button onclick="showSurahList()">Ku Noqo Liiska Suuradaha</button>
+        <h2 id="current-surah-title"></h2>
+        <div id="ayah-content">
+            </div>
+    </section>
+
+    <script src="quran.js"></script>
+</body>
+</html>

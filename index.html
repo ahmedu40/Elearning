@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elearning Project</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="/images/Blue White Modern school Logo (1).png" alt="this logo" title="this is logo" width="100px">
+            <h2>Fiqi Learn</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="articles.html">Articles</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="buttons">
+            <i class="fa-solid fa-cart-shopping fa-xl" id="cart"></i>
+            <a href="login.html"><button>Sign in</button></a>
+        </div>
+
+       
+    </header>
+
+     <div class="cart_items ">
+       
+        <div class="items-container"> 
+        </div>
+        <div class="total">
+            <h4>Total Amount is: </h4>
+            <p class="totl"></p>
+            <button class="btn_check_out">Check Out</button>
+        </div>
+    
+        </div>
+
+    <div id="main">
+        <section class="hero">
+            <div class="image">
+                <img src="/images/e-learning-2-removebg-preview.png" alt="">
+            </div>
+
+            <div class="content">
+                <p class="h2">Fiqi Learn waa Madal <span style="color: black; font-style: italic;">eWaxbarasho+ </span> ee kabaro cilmiga <span style="color: black;">Fiqi </span> <span style="font-style: italic;">ga</span>.</p>
+                <h3 style="color: black;">Hoyga Tababarka Shiiqyada Mustaqbalka</h3>
+                <span style="font-size: 40px; font-family: Open Sans, sans-serif;">Dalbo oo Daawo Durbadiiba</span>
+            </div>
+        </section>
+
+        <section class="zooms">
+            <p>Fiqi Learn Live Zoom Classes</p>
+            <button>HADA DALBO</button>
+        </section>
+
+        <div class="courses">
+            <div class="feeatures">
+                <div class="content">
+                    <h3>Fiqi Learn – Kutubta Diiniga ah iyo Barashada Islaamka</h3>
+                    <p>Fiqi Learn waxa uu dadka baraa kutubta diiniga ah sida Tafsiirka, Fiqiga, Xadiiska, iyo Caqiidada. Ma jiro qiimo dhimis, laakiin kutub kasta waxaa lagu helayaa qiimo macquul ah oo lagu darayo kharashka maamulka (admin fee).</p>
+                </div>
+
+                <div class="cards">
+
+                    <!-- Card 1: Qur'an -->
+                    <div class="card">
+                        <div class="linear">
+                            <img src="/images/islamic-school-vector-logo-design-muslim-learning-template-203523766-removebg-preview.png" alt="">
+                            <p class="islamic">Qur’an Learning Program</p>
+                            <p style="margin-top: -30px; color: black; text-align: start; padding: 10px; font-size: 20px;">
+                                <span style="color: green;">e</span> Waxbarasho Diini <span style="color: green">+</span>
+                            </p>
+                            <div class="value">
+                                <p>6 Bilood</p>
+                                <p>10 Koorsas</p>
+                            </div>
+                            <div class="small">
+                                <ul>
+                                    <li>10 Koorsas e-Barasho (Online)</li>
+                                    <li>6 Bilood oo lagu bilaabayo taariikhda diiwaangelinta</li>
+                                    <li>Tani ma ahan fasal Zoom ah</li>
+                                    <li>Shuruud: ugu yaraan 2 saacadood maalintii</li>
+                                    <li>Kuwaani waa Koorsas Video ah oo aad wakhti kasta daawan karto (On-Demand)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Fiqh -->
+                    <div class="card">
+                        <div class="linear">
+                            <img src="/images/islamic-school-vector-logo-design-muslim-learning-template-203523766-removebg-preview.png" alt="">
+                            <p class="islamic">Fiqh Learning Program</p>
+                            <p style="margin-top: -30px; color: black; text-align: start; padding: 10px; font-size: 20px;">
+                                <span style="color: green;">e</span> Waxbarasho Diini <span style="color: green">+</span>
+                            </p>
+                            <div class="value">
+                                <p>5 Bilood</p>
+                                <p>8 Koorsas</p>
+                            </div>
+                            <div class="small">
+                                <ul>
+                                    <li>8 Koorsas e-Barasho (Online)</li>
+                                    <li>5 Bilood oo lagu bilaabayo taariikhda diiwaangelinta</li>
+                                    <li>Tani ma ahan fasal Zoom ah</li>
+                                    <li>Shuruud: ugu yaraan 2 saacadood maalintii</li>
+                                    <li>Kuwaani waa Koorsas Video ah oo aad wakhti kasta daawan karto (On-Demand)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Hadith -->
+                    <div class="card">
+                        <div class="linear">
+                            <img src="/images/islamic-school-vector-logo-design-muslim-learning-template-203523766-removebg-preview.png" alt="">
+                            <p class="islamic">Hadith Learning Program</p>
+                            <p style="margin-top: -30px; color: black; text-align: start; padding: 10px; font-size: 20px;">
+                                <span style="color: green;">e</span> Waxbarasho Diini <span style="color: green">+</span>
+                            </p>
+                            <div class="value">
+                                <p>4 Bilood</p>
+                                <p>6 Koorsas</p>
+                            </div>
+                            <div class="small">
+                                <ul>
+                                    <li>6 Koorsas e-Barasho (Online)</li>
+                                    <li>4 Bilood oo lagu bilaabayo taariikhda diiwaangelinta</li>
+                                    <li>Tani ma ahan fasal Zoom ah</li>
+                                    <li>Shuruud: ugu yaraan 2 saacadood maalintii</li>
+                                    <li>Kuwaani waa Koorsas Video ah oo aad wakhti kasta daawan karto (On-Demand)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Aqeedah -->
+                    <div class="card">
+                        <div class="linear">
+                            <img src="/images/islamic-school-vector-logo-design-muslim-learning-template-203523766-removebg-preview.png" alt="">
+                            <p class="islamic">Aqeedah Learning Program</p>
+                            <p style="margin-top: -30px; color: black; text-align: start; padding: 10px; font-size: 20px;">
+                                <span style="color: green;">e</span> Waxbarasho Diini <span style="color: green">+</span>
+                            </p>
+                            <div class="value">
+                                <p>5 Bilood</p>
+                                <p>7 Koorsas</p>
+                            </div>
+                            <div class="small">
+                                <ul>
+                                    <li>7 Koorsas e-Barasho (Online)</li>
+                                    <li>5 Bilood oo lagu bilaabayo taariikhda diiwaangelinta</li>
+                                    <li>Tani ma ahan fasal Zoom ah</li>
+                                    <li>Shuruud: ugu yaraan 2 saacadood maalintii</li>
+                                    <li>Kuwaani waa Koorsas Video ah oo aad wakhti kasta daawan karto (On-Demand)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Tafsiir -->
+                    <div class="card">
+                        <div class="linear">
+                            <img src="/images/islamic-school-vector-logo-design-muslim-learning-template-203523766-removebg-preview.png" alt="">
+                            <p class="islamic">Tafsiir Learning Program</p>
+                            <p style="margin-top: -30px; color: black; text-align: start; padding: 10px; font-size: 20px;">
+                                <span style="color: green;">e</span> Waxbarasho Diini <span style="color: green">+</span>
+                            </p>
+                            <div class="value">
+                                <p>6 Bilood</p>
+                                <p>8 Koorsas</p>
+                            </div>
+                            <div class="small">
+                                <ul>
+                                    <li>8 Koorsas e-Barasho (Online)</li>
+                                    <li>6 Bilood oo lagu bilaabayo taariikhda diiwaangelinta</li>
+                                    <li>Tani ma ahan fasal Zoom ah</li>
+                                    <li>Shuruud: ugu yaraan 2 saacadood maalintii</li>
+                                    <li>Kuwaani waa Koorsas Video ah oo aad wakhti kasta daawan karto (On-Demand)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Akhlaaq -->
+                    <div class="card">
+                        <div class="linear">
+                            <img src="/images/islamic-school-vector-logo-design-muslim-learning-template-203523766-removebg-preview.png" alt="">
+                            <p class="islamic">Akhlaaq Learning Program</p>
+                            <p style="margin-top: -30px; color: black; text-align: start; padding: 10px; font-size: 20px;">
+                                <span style="color: green;">e</span> Waxbarasho Diini <span style="color: green">+</span>
+                            </p>
+                            <div class="value">
+                                <p>4 Bilood</p>
+                                <p>5 Koorsas</p>
+                            </div>
+                            <div class="small">
+                                <ul>
+                                    <li>5 Koorsas e-Barasho (Online)</li>
+                                    <li>4 Bilood oo lagu bilaabayo taariikhda diiwaangelinta</li>
+                                    <li>Tani ma ahan fasal Zoom ah</li>
+                                    <li>Shuruud: ugu yaraan 2 saacadood maalintii</li>
+                                    <li>Kuwaani waa Koorsas Video ah oo aad wakhti kasta daawan karto (On-Demand)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 7: Salah & Ibadah -->
+                    <div class="card">
+                        <div class="linear">
+                            <img src="/images/islamic-school-vector-logo-design-muslim-learning-template-203523766-removebg-preview.png" alt="">
+                            <p class="islamic">Salah & Ibadah Program</p>
+                            <p style="margin-top: -30px; color: black; text-align: start; padding: 10px; font-size: 20px;">
+                                <span style="color: green;">e</span> Waxbarasho Diini <span style="color: green">+</span>
+                            </p>
+                            <div class="value">
+                                <p>3 Bilood</p>
+                                <p>4 Koorsas</p>
+                            </div>
+                            <div class="small">
+                                <ul>
+                                    <li>4 Koorsas e-Barasho (Online)</li>
+                                    <li>3 Bilood oo lagu bilaabayo taariikhda diiwaangelinta</li>
+                                    <li>Tani ma ahan fasal Zoom ah</li>
+                                    <li>Shuruud: ugu yaraan 2 saacadood maalintii</li>
+                                    <li>Kuwaani waa Koorsas Video ah oo aad wakhti kasta daawan karto (On-Demand)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 8: Islamic History -->
+                    <div class="card">
+                        <div class="linear">
+                            <img src="/images/islamic-school-vector-logo-design-muslim-learning-template-203523766-removebg-preview.png" alt="">
+                            <p class="islamic">Islamic History Program</p>
+                            <p style="margin-top: -30px; color: black; text-align: start; padding: 10px; font-size: 20px;">
+                                <span style="color: green;">e</span> Waxbarasho Diini <span style="color: green">+</span>
+                            </p>
+                            <div class="value">
+                                <p>6 Bilood</p>
+                                <p>9 Koorsas</p>
+                            </div>
+                            <div class="small">
+                                <ul>
+                                    <li>9 Koorsas e-Barasho (Online)</li>
+                                    <li>6 Bilood oo lagu bilaabayo taariikhda diiwaangelinta</li>
+                                    <li>Tani ma ahan fasal Zoom ah</li>
+                                    <li>Shuruud: ugu yaraan 2 saacadood maalintii</li>
+                                    <li>Kuwaani waa Koorsas Video ah oo aad wakhti kasta daawan karto (On-Demand)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 9: Islamic Culture -->
+                    <div class="card">
+                        <div class="linear">
+                            <img src="/images/islamic-school-vector-logo-design-muslim-learning-template-203523766-removebg-preview.png" alt="">
+                            <p class="islamic">Islamic Culture Program</p>
+                            <p style="margin-top: -30px; color: black; text-align: start; padding: 10px; font-size: 20px;">
+                                <span style="color: green;">e</span> Waxbarasho Diini <span style="color: green">+</span>
+                            </p>
+                            <div class="value">
+                                <p>5 Bilood</p>
+                                <p>7 Koorsas</p>
+                            </div>
+                            <div class="small">
+                                <ul>
+                                    <li>7 Koorsas e-Barasho (Online)</li>
+                                    <li>5 Bilood oo lagu bilaabayo taariikhda diiwaangelinta</li>
+                                    <li>Tani ma ahan fasal Zoom ah</li>
+                                    <li>Shuruud: ugu yaraan 2 saacadood maalintii</li>
+                                    <li>Kuwaani waa Koorsas Video ah oo aad wakhti kasta daawan karto (On-Demand)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div> <!-- cards end -->
+
+            </div> <!-- feeatures end -->
+        </div> <!-- courses end -->
+
+        
+        <section class="library">
+
+            <h3>
+
+                Fiqi Learn Cousrse <span> Library</span>
+                
+            </h3>
+
+
+
+        </section>
+
+    <section class="cards2">
+
+    <!-- Card 1: Qur'aan -->
+    <div class="card2">
+        <div class="image">
+            <img src="images/pexels-michael-burrows-7129614.jpg" alt="Buug Qur'aan ah">
+        </div>
+        <div class="content2">
+            <a href="quran.html"><h2>Barashada Qur'aanka Kariimka</h2>
+                </a>
+            <p>Casharro Qur'aan ah oo loogu talagalay akhris sax ah iyo fahamka macnaha.</p>
+        </div>
+    </div>
+
+    <!-- Card 2: Salaad -->
+    <div class="card2">
+        <div class="image">
+            <img src="images/pexels-michael-burrows-7129750.jpg" alt="Nin salaad ku jira">
+        </div>
+        <div class="content2">
+            <h2>Barashada Salaadda</h2>
+            <p>Tallaabo-tallaabo ku saabsan sida loo tukado salaadda saxda ah.</p>
+        </div>
+    </div>
+
+    <!-- Card 3: Tasbiix -->
+    <div class="card2">
+        <div class="image">
+            <img src="images/pexels-rdne-7249245.jpg" alt="Nin tasbiixsanaya">
+        </div>
+        <div class="content2">
+            <h2>Barashada Tasbiixda</h2>
+            <p>Casharro ku saabsan dhahooyinka Alle loo xuso iyo fadliga Tasbiixda.</p>
+        </div>
+    </div>
+
+    <!-- Card 4: Tafsiir -->
+    <div class="card2">
+        <div class="image">
+            <img src="images/pexels-rdne-7249180.jpg" alt="Akhrinta Tafsiirka Qur'aan">
+        </div>
+        <div class="content2">
+            <h2>Barashada Tafsiirka</h2>
+            <p>Fahamka macnaha aayadaha Qur'aanka iyo nolosha lagu dabaqi karo.</p>
+        </div>
+    </div>
+
+    <!-- Card 5: Masjid -->
+    <div class="card2">
+        <div class="image">
+            <img src="images/pexels-serra-eray-2149867254-34029284.jpg" alt="Masjid qurxoon">
+        </div>
+        <div class="content2">
+            <h2>Masjid iyo Cibaado</h2>
+            <p>Meel qurxoon oo lagu tukado, baro qiimaha masjidka iyo cibaadada.</p>
+        </div>
+    </div>
+
+    <!-- Card 6: Taariikh -->
+    <div class="card2">
+        <div class="image">
+            <img src="images/pexels-abdghat-1827943.jpg" alt="Taariikhda Diinta Islaamka">
+        </div>
+        <div class="content2">
+            <h2>Taariikhda Islaamka</h2>
+            <p>Dhacdooyinka muhiimka ah, culimada, iyo casharro ka faa'iideysan karo.</p>
+        </div>
+    </div>
+
+    <!-- Card 7: Dhaqan -->
+    <div class="card2">
+        <div class="image">
+            <img src="images/pexels-apyfz-30947036.jpg" alt="Dadka Islaam wada joogo dhaqanka">
+        </div>
+        <div class="content2">
+            <h2>Dhaqanka Islaamka</h2>
+            <p>Barashada dhaqamada, farshaxanka, iyo nolol bulsheed ee Islaamka.</p>
+        </div>
+    </div>
+
+    <!-- Card 8: Barashada Salaadda dadka kale -->
+    <div class="card2">
+        <div class="image">
+            <img src="images/pexels-timur-weber-9127097.jpg" alt="Macallin baraya salaadda">
+        </div>
+        <div class="content2">
+            <h2>Barashada Salaadda</h2>
+            <p>Macallin khibrad leh ayaa dadka bari doona sida loo tukado salaad sax ah.</p>
+        </div>
+    </div>
+
+    <!-- Card 9: Barashada Fiqh -->
+    <div class="card2">
+        <div class="image">
+            <img src="images/pexels-timur-weber-9127732.jpg" alt="Barashada Fiqh">
+        </div>
+        <div class="content2">
+           <a href="xadiis.html"><h2>Barashada Fiqh</h2></a> 
+            <p>Casharro dhameystiran oo ku saabsan fiqiga Islaamka, xeerarka salaadda, ganacsiga, cibaadada, iyo nolosha maalinlaha ah.</p>
+        </div>
+    </div>
+
+</section>
+
+
+</section>
+
+ <section class="library2">
+
+            <h3>
+
+             kubaro mobile kaaga
+
+                
+            </h3>
+
+            <p>Fiqi Learn waxa kabaro adoo jooga goob kasta iyo goor kasta.​
+
+</p>
+
+    <div class="but">
+   <a href="#"><img src="/images/en_badge_web_generic-1.webp" alt="" width="200px"></a>
+   <a href="#"><img src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.webp" alt="" width="200px"></a>
+    </div>
+
+
+
+        </section>
+
+
+        <footer>
+    <div class="footer-container">
+        <div class="footer-columns">
+            <div class="footer-column">
+                <h3>Fiqi Learn Products</h3>
+                <ul>
+                    <li><a href="#">Fiqi Learn Courses</a></li>
+                    <li><a href="#">Fiqi Learn Learning Paths</a></li>
+                    <li><a href="#">Fiqi Learn E-Books</a></li>
+                    <li><a href="#">Fiqi Learn Tafsiir</a></li>
+                    <li><a href="#">Fiqi Learn Study Plan</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="#">Fiqi Learn Blog</a></li>
+                    <li><a href="#">Downloads</a></li>
+                    <li><a href="#">Testimonial</a></li>
+                    <li><a href="#">Sidee Loo Baran?</a></li>
+                    <li><a href="#">Fiqi Learn Groups</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Learning Paths</h3>
+                <ul>
+                    <li><a href="#">Qur'aan Learning</a></li>
+                    <li><a href="#">Fiqh Learning</a></li>
+                    <li><a href="#">Hadith Learning</a></li>
+                    <li><a href="#">Aqeedah Learning</a></li>
+                    <li><a href="#">Tafsiir Learning</a></li>
+                    <li><a href="#">Akhlaaq & Ibadah</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column-special">
+                <div class="social-links-block">
+                    <h3>Social Media Links</h3>
+                    <ul>
+                        <li><a href="#">YouTube Channel</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">TikTok</a></li>
+                    </ul>
+                </div>
+                <div class="legal-links-block">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Mobile App Privacy Policy</a></li>
+                        <li><a href="#">Sitemap</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="footer-bottom-row">
+            <div class="footer-brand-info">
+                <h1 class="brand-name">Fiqi Learn</h1>
+                <p class="brand-tagline">E-Learning Platform for Islamic Knowledge</p>
+            </div>
+            
+            <div class="footer-copyright-text">
+                <p>Copyright © 2025 - Fiqi Learn | All Rights Reserved. All company names or logos are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.</p>
+            </div>
+            
+            <div class="footer-social-icons">
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Tiktok"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+
+       
+   
+</body>
+</html>
